@@ -47,10 +47,23 @@
 
 ### 🚀 怎么用？
 
+#### ✅ 最简单的方法（推荐给 Codex / Claude Code 用户）
+
+直接把下面这个链接丢进对话框，让 AI 帮你装就行 🎉：
+
+> https://github.com/YeeKuson/rookie_skill
+
+比如说一句：「**帮我把这个仓库的 skill 装到我的技能目录里：https://github.com/YeeKuson/rookie_skill**」，剩下的交给 AI 😎。
+
+#### 🛠️ 手动方法
+
 1. 把这个文件夹放到你的技能目录下：
    - Windows：`C:\Users\<你的用户名>\.claude\skills\rookie-skill\`
-2. 在对话里说一句「**当我是小白，从 0 开始讲**」即可触发 🐣。
-3. 想恢复正常时说「**用专家视角回答**」🛑。
+
+#### 🐣 装好之后
+
+1. 在对话里说一句「**当我是小白，从 0 开始讲**」即可触发 🐣。
+2. 想恢复正常时说「**用专家视角回答**」🛑。
 
 ---
 
@@ -97,10 +110,23 @@ The more you use it, the better it understands where beginners actually get stuc
 
 ### 🚀 How to use
 
+#### ✅ The easiest way (recommended for Codex / Claude Code users)
+
+Just drop this link into the chat and let the AI install it for you 🎉:
+
+> https://github.com/YeeKuson/rookie_skill
+
+For example, say: "**Install the skill from this repo into my skills directory: https://github.com/YeeKuson/rookie_skill**" — and let the AI handle the rest 😎.
+
+#### 🛠️ The manual way
+
 1. Put this folder into your skills directory:
    - Windows: `C:\Users\<your-name>\.claude\skills\rookie-skill\`
-2. In a conversation, just say "**treat me as a beginner, explain from zero**" to trigger it 🐣.
-3. To go back to normal, say "**answer from an expert's perspective**" 🛑.
+
+#### 🐣 Once installed
+
+1. In a conversation, just say "**treat me as a beginner, explain from zero**" to trigger it 🐣.
+2. To go back to normal, say "**answer from an expert's perspective**" 🛑.
 
 ---
 
